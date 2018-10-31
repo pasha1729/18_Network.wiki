@@ -1,4 +1,6 @@
 
+***
+
 ### Create a table of problems and submitters in the DB.
 
 ***
@@ -9,4 +11,6 @@
 
 ### Use OCR (Optical Character Recognition)
 
-a
+***
+
+![](https://github.com/pasha1729/18_Network/blob/master/OCR%20example.png)
