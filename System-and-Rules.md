@@ -39,3 +39,5 @@
   - If you answer the correct answer, the problem and the applicant change.
 
   - Only four people can participate in the game.
+
+***
