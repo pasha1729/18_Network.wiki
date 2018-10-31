@@ -20,8 +20,7 @@
 ***
 ### PAINT Function (PALETTE)
 ***
-
----0------
+![](https://github.com/pasha1729/18_Network/blob/master/palette.png)
 
 ***
 
