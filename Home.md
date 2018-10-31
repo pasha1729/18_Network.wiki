@@ -1,3 +1,8 @@
 ## [SOFTWARE DEPARTMENT] 2018 NETWORK FINAL PROPOSAL
 
-### TITLE
+# TITLE
+
+**WELCOME TO PALETTE !**
+
+![](https://github.com/pasha1729/18_Network/blob/master/TYTT.png)
+
